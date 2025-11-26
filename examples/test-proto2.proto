@@ -1,0 +1,8 @@
+// Proto2 example without explicit syntax declaration
+package test;
+
+message OldMessage {
+  required int32 id = 1;
+  optional string name = 2;
+  repeated int32 scores = 3;
+}

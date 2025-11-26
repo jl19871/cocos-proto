@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package game;
+
+// Player message
+message Player {
+  int32 id = 1;
+  string name = 2;
+  int32 level = 3;
+  repeated string items = 4;
+}
+
+// Login request
+message LoginRequest {
+  string username = 1;
+  string password = 2;
+}
+
+// Login response
+message LoginResponse {
+  bool success = 1;
+  string message = 2;
+  Player player = 3;
+}

@@ -1,0 +1,56 @@
+{
+  "name": "@jam/cocos-protobuf",
+  "version": "1.0.0",
+  "description": "Modern protobuf code generator for HTML5 game engines. Supports proto2/proto3, Cocos Creator, Egret, PIXI.js, Laya and more.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "pb-cocos": "dist/cli.js",
+    "jam-proto": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "npm run clean && tsc && npm run build-runtime && npm run copy-runtime",
+    "build-runtime": "node scripts/build-runtime.js",
+    "copy-runtime": "node scripts/copy-runtime.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build",
+    "postinstall": "npm run build-runtime || true"
+  },
+  "keywords": [
+    "protobuf",
+    "proto2",
+    "proto3",
+    "cocos",
+    "cocos-creator",
+    "egret",
+    "pixijs",
+    "laya",
+    "game",
+    "protobufjs",
+    "typescript"
+  ],
+  "author": "Jam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jl19871/cocos-proto.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "chokidar": "^4.0.3",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^11.0.0",
+    "protobufjs": "^7.5.4",
+    "terser": "^5.37.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

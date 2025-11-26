@@ -1,0 +1,9 @@
+// Example proto without package declaration
+// This should trigger auto-fix
+
+syntax = "proto3";
+
+message TestMessage {
+  int32 value = 1;
+  string text = 2;
+}

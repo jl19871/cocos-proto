@@ -1,0 +1,8 @@
+src/
+scripts/
+examples/
+test/
+tsconfig.json
+.gitignore
+*.log
+.DS_Store
